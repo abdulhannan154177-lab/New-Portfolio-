@@ -1,0 +1,40 @@
+.carousel-inner{
+    height: 500px;
+}
+
+.container-fluid{
+    height: 70px;
+}
+.navbar-nav{
+   padding-left: 250px; 
+   font-size: 25px;
+   font-weight: bold;
+}
+
+.navbar-brand {
+    margin-top: 0px;
+    padding-left: 20px;
+}
+.nav-item {
+    margin: 0 5px;
+}
+.nav-link {
+    padding: 10px 20px !important;
+    color: orange !important;
+}
+.nav-link:hover {
+    background-color: rgb(216, 64, 90);
+    color: rgb(14, 10, 10) !important;
+}
+
+.main-section {
+    text-align: center;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-top: 40px;
+}
+.main-section p {
+    text-align: justify;
+    padding-left: 30px;
+    padding-right: 30px;
+}
